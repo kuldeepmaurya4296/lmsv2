@@ -1,7 +1,7 @@
 // app/api/verify/route.js
 
 import { NextResponse } from "next/server";
-import { auth } from "@clerk/nextjs/server";
+import { getCurrentUser } from "@/utils/User";
 import { createPurchase } from "@/utils/Purchase";
 import Razorpay from "razorpay";
 import dbConnect from "@/lib/dbConnect";
@@ -47,8 +47,8 @@ const verifyPaymentSignature = (orderCreationId, razorpayPaymentId, razorpaySign
 
 export async function POST(request) {
   try {
-    const { userId: clerkUserId } = await auth();
-    if (!clerkUserId) {
+    const userDb = await getCurrentUser();
+    if (!userDb) {
       return NextResponse.json({ success: false, message: "Unauthorized" }, { status: 401 });
     }
 
@@ -65,6 +65,10 @@ export async function POST(request) {
       tierType,
       couponId = null
     } = requestBody;
+
+    if (userId && String(userId) !== String(userDb._id)) {
+      return NextResponse.json({ success: false, message: "Forbidden" }, { status: 403 });
+    }
 
     console.log("Verification Request:", {
       userId, 

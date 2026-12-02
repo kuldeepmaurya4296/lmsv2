@@ -13,11 +13,14 @@ import { testRequestsFunctions } from "@/utils/Requests";
 import Loader from "@/components/Loader/Loader";
 import { Suspense } from "react";
 
+import { redirect } from "next/navigation";
+
 async function Homepage({searchParams}) {
   const resolvedSearchParams = await searchParams;
   const userDb = await getCurrentUser();
+  if (!userDb) redirect("/sign-in");
 
-  const role = await userDb.role;
+  const role = userDb.role;
   // // console.log(response);
 
   // const userId = 'user_2fOhB6AAIPOyWyR3ID5CXQDNOXh';

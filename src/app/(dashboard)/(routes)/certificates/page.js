@@ -5,11 +5,13 @@ import AdminCertificatePage from "@/components/AdminCertificatePage";
 import { getCurrentUser } from "@/utils/User";
 import Loader from "@/components/Loader/Loader";
 
+import { redirect } from "next/navigation";
+
 async function CertificatesPage({ searchParams }) {
   const resolvedSearchParams = await searchParams;
-  // // console.log("first",searchParams)
   const userDb = await getCurrentUser();
-  const role = await userDb.role
+  if (!userDb) redirect("/sign-in");
+  const role = userDb.role
   if (role == "admin") {
     return <AdminCertificatePage searchParams={resolvedSearchParams} />;
   } else if (role == "student") {

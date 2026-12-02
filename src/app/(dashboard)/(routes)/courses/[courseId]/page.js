@@ -16,11 +16,14 @@ const ErrorFallback = ({ error }) => (
   </div>
 );
 
+import { redirect } from "next/navigation";
+
 export default async function courseId({ params, searchParams }) {
   const { courseId } = await params;
   const resolvedSearchParams = await searchParams;
   const userDb = await getCurrentUser();
-  const role = await userDb.role;
+  if (!userDb) redirect("/sign-in");
+  const role = userDb.role;
 
   return (
 

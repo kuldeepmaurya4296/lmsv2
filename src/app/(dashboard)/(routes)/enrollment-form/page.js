@@ -6,8 +6,11 @@ import { format } from "date-fns";
 import Container from "@/components/ui/container";
 import Loader from "@/components/Loader/Loader";
 
+import { redirect } from "next/navigation";
+
 export default async function Page() {
   const userDb = await getCurrentUser();
+  if (!userDb) redirect("/sign-in");
   const role = userDb.role;
   const enrollmentFormData = await GetAllEnrollmentForm();
 

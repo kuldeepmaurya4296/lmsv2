@@ -27,6 +27,7 @@ export async function createPurchase(
   couponId
 ) {
   try {
+    await dbConnect();
     // Check if a purchase already exists for the user and course
     const existingPurchase = await Purchase.findOne({ userId, courseId });
 

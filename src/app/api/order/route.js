@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { auth } from "@clerk/nextjs/server";
+import { getCurrentUser } from "@/utils/User";
 import Razorpay from "razorpay";
 import dbConnect from "@/lib/dbConnect";
 import Course from "@/models/Course";
@@ -13,8 +13,8 @@ const getRazorpayClient = () =>
 
 export async function POST(request) {
   try {
-    const { userId } = await auth();
-    if (!userId) {
+    const userDb = await getCurrentUser();
+    if (!userDb) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
 

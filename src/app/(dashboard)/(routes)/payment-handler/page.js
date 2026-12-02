@@ -10,6 +10,8 @@ import PaymentHandlerButton from "@/components/paymentHandler/PaymentHandlerButt
 import Link from "next/link";
 // '/courses/{searchParams?.courseId}'
 // Main page component for payment processing
+import { redirect } from "next/navigation";
+
 async function page({ searchParams }) {
   const resolvedSearchParams = await searchParams;
 
@@ -24,6 +26,7 @@ async function page({ searchParams }) {
     discountDetails = await getDiscountDetails(discountCoupon);
   }
   const userDb = await getCurrentUser();
+  if (!userDb) redirect("/sign-in");
   const userData = await getClerkUserSafe(userDb.userId);
   const userEnrolledCourseData = await getPurchasesByUserIdAndCourseId(
     userDb?._id,

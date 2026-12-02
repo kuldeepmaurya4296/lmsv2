@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { createPurchase } from "@/utils/Purchase";
-import { auth } from "@clerk/nextjs/server";
+import { getCurrentUser } from "@/utils/User";
 import Razorpay from "razorpay";
 import dbConnect from "@/lib/dbConnect";
 import crypto from "crypto";
@@ -32,6 +32,11 @@ const verifyPaymentSignature = (orderCreationId, razorpayPaymentId, razorpaySign
 
 export async function POST(request) {
   try {
+    const userDb = await getCurrentUser();
+    if (!userDb) {
+      return NextResponse.json({ success: false, status: 'ERROR', message: "Unauthorized" }, { status: 401 });
+    }
+
     await dbConnect();
     
     // Parse request body
@@ -44,6 +49,10 @@ export async function POST(request) {
       razorpayPaymentId, 
       razorpaySignature 
     } = requestBody;
+
+    if (userId && String(userId) !== String(userDb._id)) {
+      return NextResponse.json({ success: false, status: 'ERROR', message: "Forbidden" }, { status: 403 });
+    }
 
     console.log("Verification Request:", {
       userId, 

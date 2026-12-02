@@ -28,7 +28,7 @@ export async function createCategory(title) {
 
         // console.log('Category created successfully!');
         revalidatePath(`/courses`);
-        revalidatePath(`/courses/[coursesId]`);
+        revalidatePath(`/courses/[courseId]`, "page");
 
 
         return { success: true, data: JSON.parse(JSON.stringify(savedCategory)) };
@@ -67,7 +67,7 @@ export async function updateCategory(categoryId, title) {
         const updatedCategory = await category.save();
 
         // console.log('Category updated successfully!');
-        revalidatePath(`/courses/[coursesId]`);
+        revalidatePath(`/courses/[courseId]`, "page");
 
         return { success: true, data: JSON.parse(JSON.stringify(updatedCategory)) };
     } catch (err) {
@@ -97,7 +97,7 @@ export async function deleteCategory(categoryId) {
         await category.remove();
 
         // console.log('Category deleted successfully!');
-        revalidatePath(`/courses/[coursesId]`);
+        revalidatePath(`/courses/[courseId]`, "page");
 
         return { success: true, message: "Category deleted successfully!" };
     } catch (err) {

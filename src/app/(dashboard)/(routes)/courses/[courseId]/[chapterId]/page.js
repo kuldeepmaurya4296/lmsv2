@@ -6,11 +6,13 @@ import { getChapterById } from "@/utils/Chapter";
 import { getAssignmentById } from "@/utils/Assignment";
 import Loader from "@/components/Loader/Loader";
 
+import { notFound, redirect } from "next/navigation";
+
 async function ChapterIdPage({ params }) {
   const { chapterId, courseId } = await params;
   const userDb = await getCurrentUser();
-  // // console.log(params);
-  const role = await userDb.role;
+  if (!userDb) redirect("/sign-in");
+  const role = userDb.role;
 
   let chapterData;
   let assignments;
@@ -18,10 +20,17 @@ async function ChapterIdPage({ params }) {
   try {
     chapterData = await getChapterById(chapterId);
   } catch (error) {
-    assignments = await getAssignmentById(chapterId);
+    try {
+      assignments = await getAssignmentById(chapterId);
+    } catch {
+      assignments = null;
+    }
   }
 
   if (role === "admin"|| role === "teacher") {
+    if (!chapterData && !assignments?.data) {
+      notFound();
+    }
     return (
       <div>
         {chapterData ? (

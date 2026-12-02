@@ -29,6 +29,10 @@ function NotificationDropDown() {
     async function fetchUser() {
       try {
         const userDb = await getCurrentUser();
+        if (!userDb) {
+          setNotifications([]);
+          return;
+        }
         const userId = userDb._id;
         const userRole = userDb.role;
         setUserId(userId);
@@ -60,18 +64,18 @@ function NotificationDropDown() {
     }
   };
 
-  const roleBasedNotifications = Array.isArray(notifications) ? notifications.filter(notification => {
-    switch (role) {
-      case "admin":
-        return notification.type === "admin";
-      case "student":
-        return notification.type === "student";
-      case "teacher":
-        return notification.type === "teacher";
-      default:
-        return false;
-    }
-  }) : [];
+  const ROLE_NOTIFICATION_TYPES = {
+    admin: new Set(["welcome", "role_update", "course_purchase", "payment", "new_course", "request"]),
+    teacher: new Set(["welcome", "role_update", "new_course", "request"]),
+    student: new Set(["welcome", "role_update", "course_purchase", "course_complete", "payment", "new_course"]),
+  };
+
+  const roleBasedNotifications = Array.isArray(notifications)
+    ? notifications.filter((notification) => {
+        const allowed = ROLE_NOTIFICATION_TYPES[role];
+        return allowed ? allowed.has(notification.type) : true;
+      })
+    : [];
 
   return (
     <Popover onOpenChange={(open) => setIsPopoverOpen(open)}>

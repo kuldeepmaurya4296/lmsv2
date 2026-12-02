@@ -5,10 +5,13 @@ import AllCourseTeacher from "@/components/course/AllCourseTeacher";
 import { getCurrentUser } from "@/utils/User";
 import Loader from '@/components/Loader/Loader'
 
+import { redirect } from "next/navigation";
+
 const CourseContent = async ({ searchParams }) => {
   const resolvedSearchParams = await searchParams;
   const userDb = await getCurrentUser();
-  const role = await userDb.role;
+  if (!userDb) redirect("/sign-in");
+  const role = userDb.role;
 
   if (role === "admin") {
     return <AllCoursesAdmin />;
