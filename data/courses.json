@@ -1,0 +1,148 @@
+[
+  {
+    "_id": "66c000000000000000000001",
+    "title": "Generative AI Foundations",
+    "description": [
+      {
+        "desc": "Master the core concepts of Generative AI, Large Language Models (LLMs), and real-world workflows across Indian industries.",
+        "points": [
+          "Understand transformer architectures, tokens, and attention mechanisms",
+          "Build practical workflows with ChatGPT, Gemini, and open-weights models",
+          "Evaluate model outputs for hallucination, accuracy, and enterprise safety"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/GenerativeAI.png",
+    "isPublished": true,
+    "category": "66b000000000000000000001",
+    "price": { "beginner": 999, "intermediate": 1999, "advanced": 2999 },
+    "teacherId": ["66a000000000000000000002"],
+    "averageRating": 4.8
+  },
+  {
+    "_id": "66c000000000000000000002",
+    "title": "Prompt Engineering Mastery",
+    "description": [
+      {
+        "desc": "Learn structured prompting techniques, few-shot learning, chain-of-thought reasoning, and tool-calling patterns.",
+        "points": [
+          "Zero-shot, few-shot, and persona-based prompting frameworks",
+          "Structured JSON extraction and multi-step reasoning pipelines",
+          "Prompt evaluation, red-teaming, and iterative refinement"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/WhatIsPromptEnginering.png",
+    "isPublished": true,
+    "category": "66b000000000000000000002",
+    "price": { "beginner": 799, "intermediate": 1499, "advanced": 2499 },
+    "teacherId": ["66a000000000000000000002", "66a000000000000000000003"],
+    "averageRating": 4.7
+  },
+  {
+    "_id": "66c000000000000000000003",
+    "title": "Applied Data Science & ML",
+    "description": [
+      {
+        "desc": "Hands-on data analysis, feature engineering, and predictive modeling with Python and scikit-learn.",
+        "points": [
+          "Exploratory data analysis and missing-value imputation",
+          "Regression, classification, and clustering pipelines",
+          "Cross-validation, metrics, and model deployment basics"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/DS.jpg",
+    "isPublished": true,
+    "category": "66b000000000000000000003",
+    "price": { "beginner": 1299, "intermediate": 2499, "advanced": 3499 },
+    "teacherId": ["66a000000000000000000003"],
+    "averageRating": 4.6
+  },
+  {
+    "_id": "66c000000000000000000004",
+    "title": "AI Ethics & Responsible Governance",
+    "description": [
+      {
+        "desc": "Explore algorithmic fairness, transparency, DPDP privacy compliance, and responsible AI deployment.",
+        "points": [
+          "Identifying and mitigating dataset and model bias",
+          "Data privacy, consent, and India's DPDP Act alignment",
+          "Auditing AI systems for explainability and accountability"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/EthicsBook1.png",
+    "isPublished": true,
+    "category": "66b000000000000000000004",
+    "price": { "beginner": 499, "intermediate": 999, "advanced": 1499 },
+    "teacherId": ["66a000000000000000000007"],
+    "averageRating": 4.9
+  },
+  {
+    "_id": "66c000000000000000000005",
+    "title": "AI for Government & Public Administration",
+    "description": [
+      {
+        "desc": "Designed for civil servants and public-sector teams to streamline citizen services, document processing, and policy analytics.",
+        "points": [
+          "Automating grievance redressal and multilingual citizen support",
+          "Summarizing policy briefs and RTI/administrative records",
+          "Procurement and security checklists for government AI pilots"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/professionals.png",
+    "isPublished": true,
+    "category": "66b000000000000000000005",
+    "price": { "beginner": 599, "intermediate": 1199, "advanced": 1999 },
+    "teacherId": ["66a000000000000000000002", "66a000000000000000000007"],
+    "averageRating": 4.8
+  },
+  {
+    "_id": "66c000000000000000000006",
+    "title": "AI Career Accelerator for Students & Job Seekers",
+    "description": [
+      {
+        "desc": "Build an AI-ready portfolio, automate interview prep, and ship capstone projects tailored to hiring managers.",
+        "points": [
+          "Resume tailoring and ATS optimization with AI",
+          "Building and documenting 3 end-to-end AI portfolio projects",
+          "Mock technical & behavioral interviews using structured prompts"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/JobSeekers.png",
+    "isPublished": true,
+    "category": "66b000000000000000000006",
+    "price": { "beginner": 699, "intermediate": 1399, "advanced": 2199 },
+    "teacherId": ["66a000000000000000000003"],
+    "averageRating": 4.5
+  },
+  {
+    "_id": "66c000000000000000000007",
+    "title": "Multimodal AI & Gemini Workflows (Draft)",
+    "description": [
+      {
+        "desc": "Upcoming course covering image, audio, video, and document understanding with multimodal models.",
+        "points": [
+          "Extracting structured tables from scanned PDFs",
+          "Building voice-enabled study assistants"
+        ]
+      }
+    ],
+    "userId": "66a000000000000000000001",
+    "imageUrl": "/GeminiBook.png",
+    "isPublished": false,
+    "category": "66b000000000000000000001",
+    "price": { "beginner": 999, "intermediate": 1999, "advanced": 2999 },
+    "teacherId": ["66a000000000000000000002"],
+    "averageRating": 0
+  }
+]

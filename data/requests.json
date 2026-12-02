@@ -1,0 +1,55 @@
+[
+  {
+    "_id": "672000000000000000000001",
+    "userId": "66a000000000000000000002",
+    "courseId": "66c000000000000000000001",
+    "type": "Chapter",
+    "status": "Pending",
+    "chapterId": "66d000000000000000000002",
+    "changes": {
+      "title": "How Large Language Models Work (2026 Edition)",
+      "description": { "desc": "Updated breakdown of tokenization, attention, and reasoning-model inference." }
+    }
+  },
+  {
+    "_id": "672000000000000000000002",
+    "userId": "66a000000000000000000002",
+    "courseId": "66c000000000000000000001",
+    "type": "Assignment",
+    "status": "Approved",
+    "assignmentId": "66e000000000000000000001",
+    "review": "Clear rubric and well-structured worksheet for beginners.",
+    "changes": { "title": "AI Use-Case Identification Worksheet" }
+  },
+  {
+    "_id": "672000000000000000000003",
+    "userId": "66a000000000000000000003",
+    "courseId": "66c000000000000000000002",
+    "type": "Course",
+    "status": "Rejected",
+    "review": "Please add two more concrete industry examples to the course overview.",
+    "changes": { "title": "Prompt Engineering Mastery" }
+  },
+  {
+    "_id": "672000000000000000000004",
+    "userId": "66a000000000000000000002",
+    "courseId": "66c000000000000000000005",
+    "type": "Chapter",
+    "status": "Pending",
+    "chapterId": "66d000000000000000000011",
+    "changes": {
+      "title": "AI Citizen Services & Bhashini Integration",
+      "description": { "desc": "Added live Bhashini translation demo for district-level citizen portals." }
+    }
+  },
+  {
+    "_id": "672000000000000000000005",
+    "userId": "66a000000000000000000003",
+    "courseId": "66c000000000000000000003",
+    "type": "Assignment",
+    "status": "Approved",
+    "assignmentId": "66e000000000000000000004",
+    "review": "Approved for Intermediate & Beginner cohorts.",
+    "changes": { "title": "EDA Report on Public Healthcare Dataset" }
+  }
+]

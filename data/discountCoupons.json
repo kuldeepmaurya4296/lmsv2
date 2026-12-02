@@ -1,0 +1,7 @@
+[
+  { "_id": "670000000000000000000001", "title": "Welcome 50% Off", "code": "WELCOME50", "isActive": true, "discountPercentage": 50 },
+  { "_id": "670000000000000000000002", "title": "FETA Scholar 100% Free", "code": "FETA100", "isActive": true, "discountPercentage": 100 },
+  { "_id": "670000000000000000000003", "title": "Early Bird 25% Off", "code": "EARLY25", "isActive": false, "discountPercentage": 25 },
+  { "_id": "670000000000000000000004", "title": "Campus Fest 30% Off", "code": "CAMPUS30", "isActive": true, "discountPercentage": 30 },
+  { "_id": "670000000000000000000005", "title": "Gov Employee 40% Grant", "code": "GOVAI40", "isActive": true, "discountPercentage": 40 }
+]

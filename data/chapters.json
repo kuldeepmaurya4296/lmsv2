@@ -1,0 +1,194 @@
+[
+  {
+    "_id": "66d000000000000000000001",
+    "title": "What is Artificial Intelligence?",
+    "description": {
+      "desc": "An accessible introduction to AI, machine learning, and generative models with everyday Indian examples.",
+      "points": ["History of AI", "Narrow vs General AI", "Modern LLM ecosystem"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/WhatIsAI.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000001",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000002",
+    "title": "How Large Language Models Work",
+    "description": {
+      "desc": "Tokens, embeddings, attention mechanisms, and next-token prediction explained visually.",
+      "points": ["Tokenization basics", "Context windows", "Temperature & sampling"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Chapter1.png",
+    "sNo": 2,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000001",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000003",
+    "title": "Retrieval-Augmented Generation (RAG) Architecture",
+    "description": {
+      "desc": "Connect LLMs to private documents and vector databases to ground answers in verified sources.",
+      "points": ["Chunking strategies", "Vector embeddings & similarity search", "Citation & grounding"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Book2.png",
+    "sNo": 3,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000001",
+    "tierType": "Intermediate",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000004",
+    "title": "Fine-Tuning & Deploying Production AI Agents",
+    "description": {
+      "desc": "Evaluate when to prompt vs RAG vs fine-tune, and monitor latency, cost, and guardrails in production.",
+      "points": ["LoRA & parameter-efficient tuning", "Tool calling & agent loops", "Evaluation benchmarks"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Book3.png",
+    "sNo": 4,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000001",
+    "tierType": "Advanced",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000005",
+    "title": "Anatomy of an Effective Prompt",
+    "description": {
+      "desc": "Break down role, context, task, constraints, and output format for consistent AI responses.",
+      "points": ["System vs user instructions", "Clarity & constraint setting", "Common anti-patterns"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/WhatIsPrompt.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000002",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000006",
+    "title": "Few-Shot & Chain-of-Thought Prompting",
+    "description": {
+      "desc": "Boost reasoning accuracy on math, logic, and classification tasks using worked examples.",
+      "points": ["Selecting representative examples", "Step-by-step reasoning", "Self-consistency checks"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/UseChatGPT.png",
+    "sNo": 2,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000002",
+    "tierType": "Intermediate",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000007",
+    "title": "Automated Prompt Evaluation & Guardrails",
+    "description": {
+      "desc": "Build regression test suites for prompts and defend against prompt injection.",
+      "points": ["LLM-as-a-judge scoring", "Injection defense", "JSON schema enforcement"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/PromptBook.png",
+    "sNo": 3,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000002",
+    "tierType": "Advanced",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000008",
+    "title": "Exploratory Data Analysis with Python",
+    "description": {
+      "desc": "Clean messy datasets, handle outliers, and uncover patterns before training ML models.",
+      "points": ["Handling missing values", "Distribution plots", "Correlation analysis"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Course2.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000003",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000009",
+    "title": "Supervised Learning: Regression & Trees",
+    "description": {
+      "desc": "Train linear models, decision trees, and gradient-boosted ensembles with proper train/test splits.",
+      "points": ["Bias-variance tradeoff", "Cross-validation", "Feature importance"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Course3.png",
+    "sNo": 2,
+    "isPublished": true,
+    "isFree": false,
+    "courseId": "66c000000000000000000003",
+    "tierType": "Intermediate",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000010",
+    "title": "Fairness, Bias & Transparency in AI",
+    "description": {
+      "desc": "Examine real-world case studies of algorithmic bias and practical fairness metrics.",
+      "points": ["Demographic parity", "Equalized odds", "Model cards & documentation"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Book4.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000004",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000011",
+    "title": "AI Citizen Services & Multilingual Workflows",
+    "description": {
+      "desc": "Design citizen-facing helplines and document triage workflows across regional languages.",
+      "points": ["Bhashini & regional language support", "Human-in-the-loop escalation", "Audit logging"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Course2.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000005",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  },
+  {
+    "_id": "66d000000000000000000012",
+    "title": "Building Your AI Portfolio & GitHub Showcase",
+    "description": {
+      "desc": "Package notebooks, live demos, and architecture diagrams to stand out to recruiters.",
+      "points": ["Writing clear READMEs", "Recording 2-minute project walkthroughs", "Quantifying impact"]
+    },
+    "videoUrl": "v69R01n6b2B0000000000000000000000000000000000",
+    "thumbnailUrl": "/Book5.png",
+    "sNo": 1,
+    "isPublished": true,
+    "isFree": true,
+    "courseId": "66c000000000000000000006",
+    "tierType": "Beginner",
+    "approvedStatus": "Approved"
+  }
+]

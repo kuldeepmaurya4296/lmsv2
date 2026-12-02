@@ -1,0 +1,10 @@
+[
+  { "_id": "673000000000000000000001", "userId": "66a000000000000000000004", "chapterId": "66d000000000000000000001", "isCompleted": true, "currentProgress": 540, "chapterDuration": 540 },
+  { "_id": "673000000000000000000002", "userId": "66a000000000000000000004", "chapterId": "66d000000000000000000002", "isCompleted": true, "currentProgress": 600, "chapterDuration": 600 },
+  { "_id": "673000000000000000000003", "userId": "66a000000000000000000004", "chapterId": "66d000000000000000000005", "isCompleted": true, "currentProgress": 480, "chapterDuration": 480 },
+  { "_id": "673000000000000000000004", "userId": "66a000000000000000000004", "chapterId": "66d000000000000000000006", "isCompleted": false, "currentProgress": 210, "chapterDuration": 620 },
+  { "_id": "673000000000000000000005", "userId": "66a000000000000000000005", "chapterId": "66d000000000000000000001", "isCompleted": true, "currentProgress": 540, "chapterDuration": 540 },
+  { "_id": "673000000000000000000006", "userId": "66a000000000000000000005", "chapterId": "66d000000000000000000008", "isCompleted": false, "currentProgress": 180, "chapterDuration": 700 },
+  { "_id": "673000000000000000000007", "userId": "66a000000000000000000008", "chapterId": "66d000000000000000000005", "isCompleted": true, "currentProgress": 480, "chapterDuration": 480 },
+  { "_id": "673000000000000000000008", "userId": "66a000000000000000000010", "chapterId": "66d000000000000000000010", "isCompleted": true, "currentProgress": 510, "chapterDuration": 510 }
+]

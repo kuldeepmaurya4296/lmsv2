@@ -1,0 +1,77 @@
+[
+  {
+    "_id": "66e000000000000000000001",
+    "url": "https://utfs.io/f/sample-assignment-1.pdf",
+    "chapterId": "66d000000000000000000001",
+    "courseId": "66c000000000000000000001",
+    "title": "AI Use-Case Identification Worksheet",
+    "description": {
+      "desc": "Identify 3 real-world problems in your industry or campus that can be solved responsibly with Generative AI.",
+      "points": ["Define the problem statement", "Specify expected inputs & outputs", "List hallucination & privacy risks"]
+    },
+    "sNo": 1,
+    "isPublished": true,
+    "approvedStatus": "Approved",
+    "tierType": "Beginner"
+  },
+  {
+    "_id": "66e000000000000000000002",
+    "url": "https://utfs.io/f/sample-assignment-2.pdf",
+    "chapterId": "66d000000000000000000003",
+    "courseId": "66c000000000000000000001",
+    "title": "RAG Pipeline Architecture Blueprint",
+    "description": {
+      "desc": "Design a document Q&A pipeline including chunking size, embedding model, and citation verification.",
+      "points": ["Compare 2 chunking strategies", "Define evaluation metrics"]
+    },
+    "sNo": 2,
+    "isPublished": true,
+    "approvedStatus": "Approved",
+    "tierType": "Intermediate"
+  },
+  {
+    "_id": "66e000000000000000000003",
+    "url": "https://utfs.io/f/sample-assignment-3.pdf",
+    "chapterId": "66d000000000000000000005",
+    "courseId": "66c000000000000000000002",
+    "title": "Prompt Optimization Challenge",
+    "description": {
+      "desc": "Refactor a vague prompt into a structured few-shot prompt with strict JSON output.",
+      "points": ["Include 2 few-shot examples", "Enforce strict JSON schema"]
+    },
+    "sNo": 1,
+    "isPublished": true,
+    "approvedStatus": "Approved",
+    "tierType": "Beginner"
+  },
+  {
+    "_id": "66e000000000000000000004",
+    "url": "https://utfs.io/f/sample-assignment-4.pdf",
+    "chapterId": "66d000000000000000000008",
+    "courseId": "66c000000000000000000003",
+    "title": "EDA Report on Public Healthcare Dataset",
+    "description": {
+      "desc": "Perform data cleaning, summary statistics, and 3 visual insights on the sample CSV.",
+      "points": ["Document missing-value strategy", "Explain key correlations"]
+    },
+    "sNo": 1,
+    "isPublished": true,
+    "approvedStatus": "Approved",
+    "tierType": "Beginner"
+  },
+  {
+    "_id": "66e000000000000000000005",
+    "url": "https://utfs.io/f/sample-assignment-5.pdf",
+    "chapterId": "66d000000000000000000010",
+    "courseId": "66c000000000000000000004",
+    "title": "Algorithmic Bias Audit Case Study",
+    "description": {
+      "desc": "Audit a sample hiring-screening model for disparate impact and propose mitigation steps.",
+      "points": ["Measure group fairness", "Write a 1-page model card"]
+    },
+    "sNo": 1,
+    "isPublished": true,
+    "approvedStatus": "Approved",
+    "tierType": "Beginner"
+  }
+]

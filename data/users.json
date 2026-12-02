@@ -1,0 +1,14 @@
+[
+  { "_id": "66a000000000000000000001", "userId": "dummy_admin_1", "role": "admin", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000002", "userId": "dummy_teacher_1", "role": "teacher", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000003", "userId": "dummy_teacher_2", "role": "teacher", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000007", "userId": "dummy_teacher_3", "role": "teacher", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000004", "userId": "dummy_student_1", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000005", "userId": "dummy_student_2", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000006", "userId": "dummy_student_3", "role": "student", "isEnrolledForm": false },
+  { "_id": "66a000000000000000000008", "userId": "dummy_student_4", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000009", "userId": "dummy_student_5", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000010", "userId": "dummy_student_6", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000011", "userId": "dummy_student_7", "role": "student", "isEnrolledForm": true },
+  { "_id": "66a000000000000000000012", "userId": "dummy_student_8", "role": "student", "isEnrolledForm": false }
+]

@@ -1,0 +1,14 @@
+[
+  { "_id": "671000000000000000000001", "userId": "66a000000000000000000004", "courseId": "66c000000000000000000001", "tierType": "Beginner", "amountReceived": "999", "txnToken": "pay_dummy_001", "createdAt": "2026-07-12T10:00:00.000Z" },
+  { "_id": "671000000000000000000002", "userId": "66a000000000000000000005", "courseId": "66c000000000000000000001", "tierType": "Advanced", "amountReceived": "2999", "txnToken": "pay_dummy_002", "couponId": "670000000000000000000001", "createdAt": "2026-07-24T10:00:00.000Z" },
+  { "_id": "671000000000000000000003", "userId": "66a000000000000000000008", "courseId": "66c000000000000000000002", "tierType": "Beginner", "amountReceived": "799", "txnToken": "pay_dummy_003", "createdAt": "2026-08-05T10:00:00.000Z" },
+  { "_id": "671000000000000000000004", "userId": "66a000000000000000000009", "courseId": "66c000000000000000000003", "tierType": "Intermediate", "amountReceived": "2499", "txnToken": "pay_dummy_004", "createdAt": "2026-08-19T10:00:00.000Z" },
+  { "_id": "671000000000000000000005", "userId": "66a000000000000000000004", "courseId": "66c000000000000000000002", "tierType": "Intermediate", "amountReceived": "1499", "txnToken": "pay_dummy_005", "createdAt": "2026-09-03T10:00:00.000Z" },
+  { "_id": "671000000000000000000006", "userId": "66a000000000000000000010", "courseId": "66c000000000000000000004", "tierType": "Advanced", "amountReceived": "1499", "txnToken": "pay_dummy_006", "createdAt": "2026-09-18T10:00:00.000Z" },
+  { "_id": "671000000000000000000007", "userId": "66a000000000000000000011", "courseId": "66c000000000000000000005", "tierType": "Intermediate", "amountReceived": "1199", "txnToken": "pay_dummy_007", "createdAt": "2026-10-08T10:00:00.000Z" },
+  { "_id": "671000000000000000000008", "userId": "66a000000000000000000005", "courseId": "66c000000000000000000003", "tierType": "Beginner", "amountReceived": "1299", "txnToken": "pay_dummy_008", "createdAt": "2026-10-22T10:00:00.000Z" },
+  { "_id": "671000000000000000000009", "userId": "66a000000000000000000008", "courseId": "66c000000000000000000001", "tierType": "Intermediate", "amountReceived": "1999", "txnToken": "pay_dummy_009", "createdAt": "2026-11-04T10:00:00.000Z" },
+  { "_id": "671000000000000000000010", "userId": "66a000000000000000000009", "courseId": "66c000000000000000000006", "tierType": "Advanced", "amountReceived": "2199", "txnToken": "pay_dummy_010", "createdAt": "2026-11-15T10:00:00.000Z" },
+  { "_id": "671000000000000000000011", "userId": "66a000000000000000000010", "courseId": "66c000000000000000000001", "tierType": "Beginner", "amountReceived": "499", "txnToken": "pay_dummy_011", "couponId": "670000000000000000000001", "createdAt": "2026-11-27T10:00:00.000Z" },
+  { "_id": "671000000000000000000012", "userId": "66a000000000000000000011", "courseId": "66c000000000000000000002", "tierType": "Advanced", "amountReceived": "2499", "txnToken": "pay_dummy_012", "createdAt": "2026-12-01T10:00:00.000Z" }
+]

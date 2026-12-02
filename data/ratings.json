@@ -1,0 +1,6 @@
+[
+  { "_id": "675000000000000000000001", "userId": "66a000000000000000000004", "courseId": "66c000000000000000000001", "rating": 5, "review": "Clear explanations and practical Indian industry examples!" },
+  { "_id": "675000000000000000000002", "userId": "66a000000000000000000005", "courseId": "66c000000000000000000001", "rating": 4, "review": "Great foundation for beginners transitioning into AI." },
+  { "_id": "675000000000000000000003", "userId": "66a000000000000000000008", "courseId": "66c000000000000000000002", "rating": 5, "review": "Few-shot and JSON schema exercises immediately improved my workflow." },
+  { "_id": "675000000000000000000004", "userId": "66a000000000000000000010", "courseId": "66c000000000000000000004", "rating": 5, "review": "Essential coverage of DPDP compliance and fairness audits." }
+]

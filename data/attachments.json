@@ -1,0 +1,8 @@
+[
+  { "_id": "66f000000000000000000001", "url": "https://utfs.io/f/sample-notes-1.pdf", "chapterId": "66d000000000000000000001", "title": "Generative AI Quick Reference Guide" },
+  { "_id": "66f000000000000000000002", "url": "https://utfs.io/f/sample-notes-2.pdf", "chapterId": "66d000000000000000000002", "title": "LLM Tokenization & Sampling Cheat Sheet" },
+  { "_id": "66f000000000000000000003", "url": "https://utfs.io/f/sample-notes-3.pdf", "chapterId": "66d000000000000000000003", "title": "RAG Vector Database Comparison" },
+  { "_id": "66f000000000000000000004", "url": "https://utfs.io/f/sample-notes-4.pdf", "chapterId": "66d000000000000000000005", "title": "Prompt Engineering Frameworks Handbook" },
+  { "_id": "66f000000000000000000005", "url": "https://utfs.io/f/sample-notes-5.pdf", "chapterId": "66d000000000000000000008", "title": "Python Pandas & EDA Checklist" },
+  { "_id": "66f000000000000000000006", "url": "https://utfs.io/f/sample-notes-6.pdf", "chapterId": "66d000000000000000000010", "title": "Responsible AI & DPDP Compliance Summary" }
+]

@@ -1,0 +1,5 @@
+[
+  { "_id": "676000000000000000000001", "userId": "66a000000000000000000004", "courseId": "66c000000000000000000001", "tierType": "Beginner", "isCourseCompleted": true, "completionPercentage": 100, "durationLeft": 0, "completedOn": "2026-10-28T12:00:00.000Z" },
+  { "_id": "676000000000000000000002", "userId": "66a000000000000000000008", "courseId": "66c000000000000000000002", "tierType": "Beginner", "isCourseCompleted": true, "completionPercentage": 100, "durationLeft": 0, "completedOn": "2026-11-12T12:00:00.000Z" },
+  { "_id": "676000000000000000000003", "userId": "66a000000000000000000010", "courseId": "66c000000000000000000004", "tierType": "Beginner", "isCourseCompleted": true, "completionPercentage": 100, "durationLeft": 0, "completedOn": "2026-11-25T12:00:00.000Z" }
+]

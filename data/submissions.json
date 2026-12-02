@@ -1,0 +1,6 @@
+[
+  { "_id": "674000000000000000000001", "userId": "66a000000000000000000004", "assignmentId": "66e000000000000000000001", "status": true, "url": "https://utfs.io/f/sample-submission-1.pdf", "score": 92 },
+  { "_id": "674000000000000000000002", "userId": "66a000000000000000000004", "assignmentId": "66e000000000000000000003", "status": true, "url": "https://utfs.io/f/sample-submission-2.pdf", "score": 88 },
+  { "_id": "674000000000000000000003", "userId": "66a000000000000000000005", "assignmentId": "66e000000000000000000001", "status": false, "url": "https://utfs.io/f/sample-submission-3.pdf" },
+  { "_id": "674000000000000000000004", "userId": "66a000000000000000000008", "assignmentId": "66e000000000000000000003", "status": true, "url": "https://utfs.io/f/sample-submission-4.pdf", "score": 95 }
+]

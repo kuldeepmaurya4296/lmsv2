@@ -1,0 +1,9 @@
+[
+  { "_id": "677000000000000000000001", "userId": "66a000000000000000000004", "type": "welcome", "message": "Welcome to FETA LMS! Your student dashboard is ready.", "read": false },
+  { "_id": "677000000000000000000002", "userId": "66a000000000000000000004", "type": "course_complete", "message": "Congratulations! You completed Generative AI Foundations (Beginner).", "read": false },
+  { "_id": "677000000000000000000003", "userId": "66a000000000000000000004", "type": "payment", "message": "Enrollment confirmed for Prompt Engineering Mastery (Intermediate).", "read": true },
+  { "_id": "677000000000000000000004", "userId": "66a000000000000000000002", "type": "request", "message": "Your assignment request in Generative AI Foundations was approved.", "read": false },
+  { "_id": "677000000000000000000005", "userId": "66a000000000000000000002", "type": "new_course", "message": "You were assigned to AI for Government & Public Administration.", "read": false },
+  { "_id": "677000000000000000000006", "userId": "66a000000000000000000001", "type": "request", "message": "2 pending teacher change requests awaiting admin review.", "read": false },
+  { "_id": "677000000000000000000007", "userId": "66a000000000000000000001", "type": "course_purchase", "message": "New Advanced tier purchase recorded for Prompt Engineering Mastery.", "read": false }
+]
